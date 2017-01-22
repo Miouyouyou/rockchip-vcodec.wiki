@@ -1,4 +1,4 @@
-```
+```c
 typedef struct JpegRegSet {
     struct {
         RK_U32  sw_pp_max_burst     : 5;
