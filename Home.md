@@ -31,3 +31,8 @@ Anyway, here's the advised methodology :
 <Myy> Alright.
 * nighty-__ has quit (Remote host closed the connection)
 ```
+
+Now, after reading the old IOMMU DRM Code in details, it seems that there's NO reference to DRM at all.
+This IOMMU DRM should be renamed IOMMU DMA, since it only deals with DMA operations.
+
+I'll see if I'd keep this "DMA only" design or if I can get DRM code to do the job for me.
